@@ -61,6 +61,19 @@ const services = [
     num: '04',
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2z" />
+        <path d="M8 12c0-2.21 1.79-4 4-4s4 1.79 4 4-1.79 4-4 4" />
+        <path d="M12 8v1M12 15v1" />
+      </svg>
+    ),
+    title: 'Claude AI Optimization',
+    desc: "Claude has become a leading AI assistant for research, decision-making, and professional workflows. GEO Digital helps strengthen your brand's authority, entity signals, and topical relevance so Claude can recognize and reference your business as a trusted source when users seek reliable answers and recommendations.",
+    delay: '0s',
+  },
+  {
+    num: '05',
+    icon: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
       </svg>
     ),
@@ -69,7 +82,7 @@ const services = [
     delay: '0.06s',
   },
   {
-    num: '05',
+    num: '06',
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
         <rect x="3" y="3" width="18" height="18" rx="3" />

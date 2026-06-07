@@ -331,10 +331,10 @@ export default function Hero() {
             The Way People Search Has <span className="hl">Changed.</span>
           </h1>
           <p className="lead">
-            Now AI is answering your customers' questions. Search has moved from links to answers. ChatGPT, Gemini, Claude, and Perplexity now decide which brands get mentioned — and which get skipped.
+            Now AI is answering your customers' questions. Search has moved from links to answers. ChatGPT, Gemini, Claude, and Perplexity now decide which brands get mentioned and which get skipped.
           </p>
           <p>
-            GEO Digital is a specialist Generative Engine Optimization (GEO) agency in India that helps businesses, brands, and enterprises increase their visibility across both traditional search engines and AI-powered platforms. We combine proven SEO expertise with advanced AI search strategies to strengthen your brand's authority, content, and digital footprint — making it easier for Google, ChatGPT, Gemini, Claude, Perplexity, and other leading AI platforms to understand, trust, cite, and recommend your business.
+            GEO Digital is a specialist Generative Engine Optimization (GEO) agency in India that helps businesses, brands, and enterprises increase their visibility across both traditional search engines and AI-powered platforms. We combine proven SEO expertise with advanced AI search strategies to strengthen your brand's authority, content, and digital footprint making it easier for Google, ChatGPT, Gemini, Claude, Perplexity, and other leading AI platforms to understand, trust, cite, and recommend your business.
           </p>
           <p className="small">
             Our goal is simple: help your brand rank higher, earn more citations, and appear in the answers your customers see — whether through search engines or AI-generated responses.
@@ -344,7 +344,7 @@ export default function Hero() {
               Get Your Free GEO Audit →
             </a>
             <a href="#contact" className="btn btn-ghost">
-              Talk to GEO Expert
+              Talk to GEO Specialist
             </a>
           </div>
         </div>
