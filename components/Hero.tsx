@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import AIAmbientLogos from './AIAmbientLogos';
 
 /* ─── Growth Canvas ─── */
 function useGrowthCanvas(canvasRef: React.RefObject<HTMLCanvasElement | null>) {
@@ -33,13 +34,22 @@ function useGrowthCanvas(canvasRef: React.RefObject<HTMLCanvasElement | null>) {
       r: Math.random() * 1.8 + 0.6,
     }));
 
-    const series = [
+    type SeriesItem = {
+      amp: number;
+      base: number;
+      sp: number;
+      sh: number;
+      col: string;
+      main?: boolean;
+    };
+
+    const series: readonly SeriesItem[] = [
       { amp: 0.05, base: 0.30, sp: 7, sh: 0, col: 'rgba(201,242,78,', main: true },
       { amp: 0.04, base: 0.50, sp: 9, sh: 1.5, col: 'rgba(168,214,47,' },
       { amp: 0.035, base: 0.66, sp: 11, sh: 3, col: 'rgba(120,150,60,' },
-    ] as const;
+    ];
 
-    const sy = (s: typeof series[number], x: number, t: number) => {
+    const sy = (s: SeriesItem, x: number, t: number) => {
       const tr = s.base - x * 0.16;
       const wob = Math.sin(x * s.sp + t + s.sh) * s.amp + Math.sin(x * s.sp * 2.2 + t * 1.4) * s.amp * 0.45;
       return (tr + wob) * h;
@@ -88,7 +98,7 @@ function useGrowthCanvas(canvasRef: React.RefObject<HTMLCanvasElement | null>) {
           const x = i / ST, px = x * w, py = sy(s, x, t);
           i === 0 ? ctx.moveTo(px, py) : ctx.lineTo(px, py);
         }
-        if (s.main) {
+                if (s.main) {
           ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath();
           const g = ctx.createLinearGradient(0, 0, 0, h);
           g.addColorStop(0, s.col + '0.16)');
@@ -313,6 +323,7 @@ export default function Hero() {
       <canvas ref={canvasRef} id="growthCanvas" />
       <div className="hero-fade" />
       <div className="spotlight" ref={spotRef} />
+      <AIAmbientLogos />
       <div className="wrap hero-grid">
         <div className="hero-copy reveal in">
           <span className="eyebrow">GEO Marketing Agency · Generative Engine Optimization</span>
